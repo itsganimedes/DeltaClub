@@ -49,3 +49,8 @@ h2{
 .centered{
     text-align: center;
 }
+
+.info {
+    color: rgb(160, 160, 176);
+    margin: 1rem;
+}
