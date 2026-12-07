@@ -1,0 +1,19 @@
+.precios_block{
+    display: flex;
+    flex-direction: column;
+
+    font-family: 'Pirulen', sans-serif;
+    color: white;
+}
+
+.precio_block{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0.5rem 2rem;
+    border-radius: 4px;
+}
+
+.precio_block:hover{
+    background: var(--neon);
+}
